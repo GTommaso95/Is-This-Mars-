@@ -2,6 +2,11 @@ Che ne pensate di questa come possibile impostazione per la mia tesi?
 
 0. Abstract
 1. Introduzione
+	Contesto: introduzione al mondo dello sviluppo videoludico e alla progettazione di videogiochi.
+	Motivazioni: interesse per il game design, lo sviluppo di videogiochi e la realizzazione di esperienze narrative interattive.
+	Obiettivo della tesi: progettazione e sviluppo di un platform 2D a carattere narrativo, utilizzando Unity.
+	Metodologia di lavoro: studio teorico, analisi di titoli esistenti, progettazione attraverso un Game Design Document e implementazione pratica.
+	Struttura dell'elaborato: breve descrizione dei capitoli successivi.
 2. Stato dell'arte videoludica
      2.1. Il genere Platform 2D
      2.2. I cinematic platformer
