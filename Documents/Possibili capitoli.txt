@@ -8,11 +8,12 @@ Che ne pensate di questa come possibile impostazione per la mia tesi?
 	Metodologia di lavoro: studio teorico, analisi di titoli esistenti, progettazione attraverso un Game Design Document e implementazione pratica.
 	Struttura dell'elaborato: breve descrizione dei capitoli successivi.
 2. Stato dell'arte videoludica
-     2.1. Il genere Platform 2D
-     2.2. I cinematic platformer
-     2.3. Analisi dei videogiochi di riferimento
-     2.4. Confronto tra i titoli analizzati
-     2.5. Tecnologie e strumenti per lo sviluppo
+     2.1. Storia ed evoluzione dei videogiochi
+     2.2. Il genere Platform 2D
+     2.3. I cinematic platformer
+     2.4. Analisi dei videogiochi di riferimento
+     2.5. Confronto tra i titoli analizzati
+     2.6. Tecnologie e strumenti per lo sviluppo
 3. Principi di Game Design
      3.1. Fondamenti di Game Design
      3.2. Gameplay e meccaniche di gioco
