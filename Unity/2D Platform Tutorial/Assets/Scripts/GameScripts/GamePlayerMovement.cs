@@ -121,4 +121,10 @@ public class GamePlayerMovement : MonoBehaviour
         else
             animator.Play("Player_Idle");
     }
+    void OnDrawGizmosSelected()
+    {
+        if (groundCheck == null) return;
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+    }
 }
