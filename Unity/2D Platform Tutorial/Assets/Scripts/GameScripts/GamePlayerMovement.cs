@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class GamePlayerMovement : MonoBehaviour
 {
-    public float moveSpeed = 5f;
+    public float moveSpeed = 10f;
     public float jumpForce = 2f;
 
     public Transform groundCheck;
