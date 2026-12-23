@@ -7162,6 +7162,14 @@ PrefabInstance:
       value: 64
       objectReference: {fileID: 0}
     - target: {fileID: 6260535449758505156, guid: 5d3c5a639e2c6504e8a9b24514430f2b, type: 3}
+      propertyPath: floatOffset.x
+      value: -0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6260535449758505156, guid: 5d3c5a639e2c6504e8a9b24514430f2b, type: 3}
+      propertyPath: floatOffset.y
+      value: 1.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 6260535449758505156, guid: 5d3c5a639e2c6504e8a9b24514430f2b, type: 3}
       propertyPath: interactRadius
       value: 1.95
       objectReference: {fileID: 0}
