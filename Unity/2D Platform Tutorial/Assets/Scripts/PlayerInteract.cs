@@ -3,7 +3,7 @@ using UnityEngine;
 public class PlayerInteract : MonoBehaviour
 {
     [Header("Item Settings")]
-    public float interactRadius = 1.1f;
+    public float interactRadius = 3f;
     public KeyCode interactKey = KeyCode.E;
     public AudioClip wrongKeySound;
     public AudioClip rightKeySound;
@@ -11,6 +11,10 @@ public class PlayerInteract : MonoBehaviour
     public float followSmoothTime = 0.15f;                 // più alto = più "in ritardo"
     public float bobAmplitude = 0.05f;                     // altezza dell'ondeggiamento
     public float bobSpeed = 3f;                            // velocità dell'ondeggiamento
+
+    public Vector2 interactOffset = Vector2.zero;
+
+    private Vector2 InteractCenter => (Vector2)transform.position + interactOffset;
 
     private Vector3 keyVelocity; // serve a SmoothDamp
     private GameObject heldItem;
@@ -25,7 +29,7 @@ public class PlayerInteract : MonoBehaviour
 
     void OnDrawGizmosSelected()
     {
-        Gizmos.DrawWireSphere(transform.position, interactRadius);
+        Gizmos.DrawWireSphere(InteractCenter, interactRadius);
     }
 
     void FixedUpdate()
@@ -92,7 +96,7 @@ public class PlayerInteract : MonoBehaviour
 
     GameObject FindNearest(params string[] tags)
     {
-        Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, interactRadius);
+        Collider2D[] hits = Physics2D.OverlapCircleAll(InteractCenter, interactRadius);
         GameObject nearest = null;
         float minDist = Mathf.Infinity;
 
@@ -107,7 +111,7 @@ public class PlayerInteract : MonoBehaviour
             }
             if (!match) continue;
 
-            float dist = Vector2.Distance(transform.position, hit.transform.position);
+            float dist = Vector2.Distance(InteractCenter, hit.transform.position);
             if (dist < minDist)
             {
                 minDist = dist;
@@ -142,7 +146,11 @@ public class PlayerInteract : MonoBehaviour
                 if (rightKeySound != null)
                     AudioManager.Instance.PlaySound(rightKeySound);
 
-                Destroy(door);
+                //Destroy(door);
+
+                door.tag = "Untagged";
+                door.GetComponent<PortaScorrevole>().Apri();
+
                 Destroy(heldItem);
                 heldItem = null;
             }
